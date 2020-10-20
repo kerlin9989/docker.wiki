@@ -93,7 +93,7 @@ Q: exe被設定成SETUID，駭客只要奪取資料並修改就可以；
 - **作業系統層虛擬化 （OS-Virtualization）**
     - Docker公司的container技術
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b6e9c38f-28b7-44c6-b99c-183510e68ea7/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b6e9c38f-28b7-44c6-b99c-183510e68ea7/Untitled.png)
+![https://github.com/kerlin9989/docker/blob/main/IMG/FVPV.png?raw=true](https://github.com/kerlin9989/docker/blob/main/IMG/FVPV.png?raw=true)
 
 ---
 
@@ -115,7 +115,7 @@ SDN
 
 openstack與k8s差異在哪
 
--openstack的出生是為了管虛擬機器，k8s是為了管container
+- openstack的出生是為了管虛擬機器，k8s是為了管container
 
 ---
 
