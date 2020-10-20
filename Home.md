@@ -1,3 +1,4 @@
+### Docekr定義
 Docker設計出來是為了保護 " **1  "個Process**
 
 - 這一個Process在運作時，共用Docker Host的Kernel;
@@ -8,11 +9,11 @@ Docker設計出來是為了保護 " **1  "個Process**
 
 完全隔離(Virtualization):
 
-Virtual Box, KVM
+- Virtual Box, KVM
 
 局部隔離(Container):
 
-Docker
+- Docker
 
 ---
 
@@ -46,33 +47,7 @@ Docker
 
 ---
 
-GO語言優點
 
-擁有C的速度、Python的簡潔、Java物件
-
-編譯完後，不需要有相依檔案;因為編譯後，他會自己去LINK到這支主程式
-
-軟體驗收
-
-成功案例: 南山人壽驗收，都是請印度公司驗收;
-
-建議家庭伺服器主機
-
-CPU 24 CORE UPPER
-
-128GB MEMORY
-
-MS service
-
-Server/Workstation ; Port 445 大多病毒從這進來，關閉這個服務
-
-Q: exe被設定成SETUID，駭客只要奪取資料並修改就可以；
-
-同學答:  檔案可以設定READ ONLY
-
-老師答: 不需要從檔案層級，從DISK DRIVER 下手； 這樣就不被檔案層級
-
-權限read only 限制。
 
 ---
 
@@ -107,6 +82,19 @@ Q: exe被設定成SETUID，駭客只要奪取資料並修改就可以；
 
 ---
 
+## 課堂上的問答
+Q: exe被設定成SETUID，駭客只要奪取資料並修改就可以；
+
+- 同學答:  檔案可以設定READ ONLY
+
+- 老師答: 不需要從檔案層級，從DISK DRIVER 下手； 這樣就不被檔案層級
+
+- 權限read only 限制。
+
+Q:建議家庭伺服器主機規格
+- CPU 24 CORE /128GB MEMORY UPPER
+---
+
 ## 關於同學提到的KEYWORD
 
 SDN 
@@ -122,3 +110,19 @@ openstack與k8s差異在哪
 ## 老師額外提到的關鍵字
 
 [Windows Sysinternals](https://docs.microsoft.com/en-us/sysinternals/)以前專門攻擊微軟的駭客所寫的
+- MS service Server/Workstation ; Port 445 大多病毒從這進來，關閉這個服務;微軟也一直拔除不了這個遺憾。
+
+軟體驗收
+- 成功案例: 南山人壽，請印度公司驗收(印度軟體強項);
+
+
+GO語言優點
+
+- 擁有C的速度、Python的簡潔、Java物件
+
+- 編譯完後，不需要有相依檔案;因為編譯後，他會自己去LINK到這支主程式
+
+
+
+
+
