@@ -38,15 +38,15 @@ Docker設計出來是為了保護 " **1  "個Process**
 ---
 
 ### UNSHARE指令
-
-- 
+- namespace可以把一個程式做隔離
+- 如同一開始所提到，container技術為的是保護一個程序; 也就是把一個程序隔離出來；
+docker公司的container技術，其實就是用Linux的name space做出來的
+- 任何一台Linux啟動，一定會啟動一個Name space; "**default** name space"
+- 現在外面在說不要再用ifconfig這個命令，因為這個命令只能看到default network name space裡面的網路卡資訊; 來取代它的是ip這個命令
 
 ### Docker的一些小眉角
-
 - Docker Guest OS 的process 1一定不能被kill(因為他被設計耳朵關掉)
-
-
-
+- Docker檔案系統，直接存在Host OS的檔案目錄;換言之，如果我們找到這個目錄；就可以直接塞東西進去到container裡面；為了避免檔案系統被竄改而使用者不知道；Docker會做Digest摘要演算， 來看檔案是否被改變。所以Docker在執行，CPU要夠強。
 ---
 
 ### 虛擬化分三種
