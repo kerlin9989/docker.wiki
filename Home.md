@@ -109,14 +109,14 @@ openstack與k8s差異在哪
 
 # 老師額外提到的關鍵字
 
-### [Windows Sysinternals](https://docs.microsoft.com/en-us/sysinternals/)以前專門攻擊微軟的駭客所寫的
+[Windows Sysinternals](https://docs.microsoft.com/en-us/sysinternals/)以前專門攻擊微軟的駭客所寫的
 - MS service Server/Workstation ; Port 445 大多病毒從這進來，關閉這個服務;微軟也一直拔除不了這個遺憾。
 
-### 軟體驗收
+軟體驗收
 - 成功案例: 南山人壽，請印度公司驗收(印度軟體強項);
 
 
-### GO語言優點
+GO語言優點
 
 - 擁有C的速度、Python的簡潔、Java物件
 
