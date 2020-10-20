@@ -61,7 +61,7 @@ Docker設計出來是為了保護 " **1  "個Process**
 - **半虛擬（Para-Virtualization）**
     - Guest OS清楚了解，自己是在虛擬環境;(Kernel修正支援的)；
 
-- 直接存取實體資源
+- **直接存取實體資源**
     - CPU VTX-X
     - 周邊裝置 IOMMU
     - 網路 SR-IOU
@@ -93,6 +93,11 @@ Q: exe被設定成SETUID，駭客只要奪取資料並修改就可以；
 
 Q:建議家庭伺服器主機規格
 - CPU 24 CORE /128GB MEMORY UPPER
+
+Q:openstack與k8s差異在哪
+
+- openstack的出生是為了管虛擬機器，k8s是為了管container
+
 ---
 
 ### 關於同學提到的KEYWORD
@@ -100,10 +105,6 @@ Q:建議家庭伺服器主機規格
 SDN 
 
 電磁彈 ， 法拉第屏障(銀行)
-
-openstack與k8s差異在哪
-
-- openstack的出生是為了管虛擬機器，k8s是為了管container
 
 ---
 
