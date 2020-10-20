@@ -4,7 +4,7 @@ Docker設計出來是為了保護 " **1  "個Process**
 - 這一個Process在運作時，共用Docker Host的Kernel;
 - Docker是局部隔離; 雖然程式隔離，但kernel共用。
 - **Kernel共用**；所以一旦Docker的Process被控制就產生Host Kernel被攻陷的危機; 所以**安全需要多著墨;** 也是Docker要學的重點之一。
-- 課後最後會教導各位Dockerless - Podman ，因為過多的daemon等同資安負擔
+- 雖然我們在學Docker但是最後，最後我們要Dockerless - Podman ，因為過多的daemon等同資安負擔
 ( 背景程式，windows 稱service；linux 稱 daemon)
 
 完全隔離(Virtualization):
