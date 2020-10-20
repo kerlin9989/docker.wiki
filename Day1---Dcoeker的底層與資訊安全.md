@@ -45,8 +45,6 @@ Docker設計出來是為了保護 " **1  "個Process**
 
 - Docker Guest OS 的process 1一定不能被kill(因為他被設計耳朵關掉)
 
----
-
 
 
 ---
@@ -61,7 +59,7 @@ Docker設計出來是為了保護 " **1  "個Process**
 - **半虛擬（Para-Virtualization）**
     - Guest OS清楚了解，自己是在虛擬環境;(Kernel修正支援的)；
 
-- **直接存取實體資源**
+- **直接存取實體資源的技術**
     - CPU VTX-X
     - 周邊裝置 IOMMU
     - 網路 SR-IOU
